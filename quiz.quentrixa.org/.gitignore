@@ -1,0 +1,30 @@
+# Editor / IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Server deploy helper script (not part of the site)
+copy-pgaes.sh
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment / secrets
+.env
+.env.*
+
+# Backup / temp files
+*.bak
+*.tmp
+*.old
+*.orig
+*~
